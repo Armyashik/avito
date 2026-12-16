@@ -1,0 +1,8 @@
+.venv/
+.uv-cache/
+data/
+__pycache__/
+runs/
+*_scores.json
+*.tmp
+solution.zip
